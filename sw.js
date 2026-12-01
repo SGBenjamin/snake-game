@@ -1,6 +1,6 @@
 // Neon Coil service worker: offline play after first visit.
 // Bump VERSION whenever you change any cached file so players get the update.
-const VERSION = 'neon-coil-v1';
+const VERSION = 'neon-coil-v2';
 const CORE = [
   '/',
   '/index.html',
